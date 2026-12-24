@@ -1,5 +1,17 @@
 # Agent instructions
 
+## Retired
+
+This repository was retired on 24 December 2026. Do not start app, prompt, workflow
+design or test work here. The booklet product continues in
+[Unitale](https://github.com/Uniwares-LTD/unitale).
+
+The one exception is the shared staging tunnel, SSH access and Dify setup, which Unitale
+and Unibase staging still use. Change it only when the user asks for that, following the
+[deployment runbook](docs/deployment/runbook.md). Do not archive or delete the repository,
+or disable its workflows, until that setup has a new owner. The rest of this file applies
+to that work.
+
 ## Purpose
 
 This repository is a non-production playground for small agentic application and generative UI experiments. Optimize for learning, clarity, and speed rather than production readiness.
