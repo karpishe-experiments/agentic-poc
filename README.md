@@ -1,5 +1,13 @@
 # Kids Booklet POC
 
+> [!IMPORTANT]
+> **Retired on 24 December 2026.** The app gets no new features or fixes. The booklet
+> product continues in [Unitale](https://github.com/Uniwares-LTD/unitale).
+>
+> This repository still owns the shared staging tunnel, SSH access and Dify setup that
+> Unitale and Unibase staging use. Until that moves elsewhere, keep the repository and its
+> workflows active, and use the [deployment runbook](docs/deployment/runbook.md) for changes.
+
 Kids Booklet is a local, single-user experiment that guides a creator from a rough story idea to an illustrated children’s picture-story PDF. It deliberately favors clear, inspectable workflow behavior over production hardening.
 
 ## Requirements
