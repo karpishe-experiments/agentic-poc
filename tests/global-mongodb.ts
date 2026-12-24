@@ -1,3 +1,4 @@
+import "../scripts/mongo-guard.mjs";
 import type { TestProject } from "vitest/node";
 
 type MongoMemoryServerModule = typeof import("mongodb-memory-server");

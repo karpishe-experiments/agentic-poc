@@ -1,3 +1,4 @@
+import "../../scripts/mongo-guard.mjs";
 import { randomUUID } from "node:crypto";
 import { MongoClient } from "mongodb";
 import { DryMongoBinary, MongoMemoryReplSet } from "mongodb-memory-server";

@@ -1,3 +1,4 @@
+import "./mongo-guard.mjs";
 import { execFileSync } from "node:child_process";
 import { cp, mkdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
